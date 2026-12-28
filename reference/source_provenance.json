@@ -1,0 +1,57 @@
+[
+  {
+    "File": "checks/check_phase.py",
+    "Original": "Final_manuscript/verification/research/agents/phase/check.py",
+    "SHA256": "59cecc82fec76bae49745aca2e1525c1902da8e21bb1086bfa9d933e979c8916"
+  },
+  {
+    "File": "checks/check_theory.py",
+    "Original": "Final_manuscript/verification/research/agents/revision_theory/check.py",
+    "SHA256": "5950930ff0ee2d5cfd0cb8469d7640b88921ece7bc99b1166fb85db16649cea0"
+  },
+  {
+    "File": "compiled_products.py",
+    "Original": "research/h4_complex_initialization/compiled_products.py",
+    "SHA256": "9e006fe536c967964fd1155f56d3fb6c8845c088714833f507bbd0c95bd3a5aa"
+  },
+  {
+    "File": "data/h4_reference/report.json",
+    "Original": "research/h4_sustained_phase_benchmark/report.json",
+    "SHA256": "94a8d8e9f8de82f13d68927a43fbc1fab7cebce74dbd993b320263035f5b985f"
+  },
+  {
+    "File": "data/h4_reference/trajectories.csv",
+    "Original": "research/h4_sustained_phase_benchmark/trajectories.csv",
+    "SHA256": "a8703b10ad5d5500760bf3c1c4dbbaf1e8b5b153f3034f2e3a4454a522a52460"
+  },
+  {
+    "File": "h4_occupation_constrained_cqite.py",
+    "Original": "h4_occupation_constrained_cqite.py",
+    "SHA256": "a96ed70f7662f303aca7943496673913bce691fa3e01b74507876335463703d0"
+  },
+  {
+    "File": "h4_selfcontained_core.py",
+    "Original": "h4_selfcontained_core.py",
+    "SHA256": "04f766af0bac167863498f56889f23b5b724b218f04d63eda02ec077f1c0f9db"
+  },
+  {
+    "File": "reference/figures/h4_occupation_constrained_panels.pdf",
+    "Original": "Final_manuscript/figures/h4_occupation_constrained_panels.pdf",
+    "SHA256": "ad69242b351a8fe8c5f00e64694c34d70e5936ecbfde607717f8c2559a136665"
+  },
+  {
+    "File": "reference/figures/spin_generators.tex",
+    "Original": "Final_manuscript/figures/spin_generators.tex",
+    "SHA256": "5bf8e8ca1b60ea6b9e779f3362d079704870ef46f68bd3adb86dc0996bc01874"
+  },
+  {
+    "File": "reference/figures/spin_limits.tex",
+    "Original": "Final_manuscript/figures/spin_limits.tex",
+    "SHA256": "12841b2c2ba81bce96f2706ca5761ca58274a957ea5fbad6c9a6ff7bde004dd8"
+  },
+  {
+    "File": "reference/figures/spin_paths.tex",
+    "Original": "Final_manuscript/figures/spin_paths.tex",
+    "SHA256": "572cf65123369c6d48ce49b46d3fdb2b41855ab4b11b28217aa36043de85bf2a"
+  }
+]

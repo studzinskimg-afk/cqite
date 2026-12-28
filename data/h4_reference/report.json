@@ -1,0 +1,211 @@
+{
+  "initial_phases_radians": [
+    0.0,
+    1.0995574287564276,
+    0.0,
+    0.0
+  ],
+  "phase_angles": [
+    "0",
+    "7*pi/20",
+    "0",
+    "0"
+  ],
+  "initial_energy_Eh": -3.1623325356387304,
+  "ground_energy_Eh": -3.5248844894577998,
+  "occupation_targets": [
+    1.8220853951773057,
+    1.6545056559296711,
+    0.3513149068547146,
+    0.17209404203830916
+  ],
+  "delta_tau_Eh_inv": 0.02,
+  "steps": 10000,
+  "final_tau_Eh_inv": 200.0,
+  "pools": {
+    "singles": {
+      "pool": "singles",
+      "raw_generator_count": 64,
+      "initial_phases_radians": [
+        0.0,
+        1.0995574287564276,
+        0.0,
+        0.0
+      ],
+      "phase_angles": [
+        "0",
+        "7*pi/20",
+        "0",
+        "0"
+      ],
+      "initial_probabilities": [
+        0.6071167233318048,
+        0.2623576044433674,
+        0.04156836981348077,
+        0.08895730241134714
+      ],
+      "initial_energy_Eh": -3.1623325356387304,
+      "ground_energy_Eh": -3.5248844894577998,
+      "final_energy_Eh": -3.431252555392997,
+      "final_energy_error_Eh": 0.09363193406480264,
+      "maximum_occupation_error": 3.469446951953614e-15,
+      "maximum_normalized_occupation_error": 3.469446951953614e-15,
+      "maximum_norm_error": 1.1102230246251565e-15,
+      "maximum_outside_initial_magnetization_amplitude": 0.0,
+      "maximum_imaginary_amplitude": 0.45638116479646756,
+      "final_projective_residual_Eh": 0.22064397657271956,
+      "final_velocity_norm_Eh": 0.06851034710906206,
+      "largest_energy_increase_Eh": 0.0,
+      "initial_spin_orbital_1rdm_eigenvalues": [
+        0.025003119677211333,
+        0.04156836981348077,
+        0.08895730241134714,
+        0.13052567222482792,
+        0.911042697588653,
+        0.911042697588653,
+        0.9334285105093081,
+        0.9584316301865192
+      ],
+      "final_spin_orbital_1rdm_eigenvalues": [
+        0.025003119677188868,
+        0.04156836981341757,
+        0.08895730241131461,
+        0.13052567222473224,
+        0.9110426975886851,
+        0.9110426975886854,
+        0.9334285105093933,
+        0.9584316301865823
+      ],
+      "ground_spin_orbital_1rdm_eigenvalues": [
+        0.08604081519702345,
+        0.08604081519702356,
+        0.1756574011728332,
+        0.17565740117283354,
+        0.827259033786965,
+        0.8272590337869654,
+        0.911042749843175,
+        0.9110427498431755
+      ],
+      "total_accepted_substeps": 10000,
+      "total_correction_iterations": 30000,
+      "occupation_targets": [
+        1.8220853951773057,
+        1.6545056559296711,
+        0.3513149068547146,
+        0.17209404203830916
+      ],
+      "delta_tau_Eh_inv": 0.02,
+      "steps": 10000,
+      "final_tau_Eh_inv": 200.0,
+      "constraint_tolerance": 2e-14,
+      "svd_rcond": 1e-10,
+      "implementation": "Unchanged Algorithm 1 covariance fit, full Hermitian pool, exact magnetization block evaluation, symmetric product predictor, same-pool unitary occupation enforcement.",
+      "input_sha256": "bef518d99d1dc44e7a00b6db2ba67a381829eb6715dea29a12175f620a7799df",
+      "product_evaluation": "Compiled ordered rotation product, validated against the original NumPy implementation",
+      "source_sha256": {
+        "run_complex_initialization.py": "22896733c60977a1787703263bd0828aecb548471440c3e4e3e983a98ac27c23",
+        "h4_occupation_constrained_cqite.py": "a96ed70f7662f303aca7943496673913bce691fa3e01b74507876335463703d0",
+        "h4_selfcontained_core.py": "04f766af0bac167863498f56889f23b5b724b218f04d63eda02ec077f1c0f9db",
+        "compiled_products.py": "9e006fe536c967964fd1155f56d3fb6c8845c088714833f507bbd0c95bd3a5aa"
+      },
+      "software": {
+        "python": "3.11.5",
+        "numpy": "1.24.3",
+        "scipy": "1.11.1"
+      },
+      "elapsed_seconds": 69.05919810000341
+    },
+    "sd": {
+      "pool": "sd",
+      "raw_generator_count": 848,
+      "initial_phases_radians": [
+        0.0,
+        1.0995574287564276,
+        0.0,
+        0.0
+      ],
+      "phase_angles": [
+        "0",
+        "7*pi/20",
+        "0",
+        "0"
+      ],
+      "initial_probabilities": [
+        0.6071167233318048,
+        0.2623576044433674,
+        0.04156836981348077,
+        0.08895730241134714
+      ],
+      "initial_energy_Eh": -3.1623325356387304,
+      "ground_energy_Eh": -3.5248844894577998,
+      "final_energy_Eh": -3.524884489457799,
+      "final_energy_error_Eh": 8.881784197001252e-16,
+      "maximum_occupation_error": 2.0872192862952943e-14,
+      "maximum_normalized_occupation_error": 2.042810365310288e-14,
+      "maximum_norm_error": 1.1102230246251565e-15,
+      "maximum_outside_initial_magnetization_amplitude": 0.0,
+      "maximum_imaginary_amplitude": 0.45638116479646756,
+      "final_projective_residual_Eh": 1.593545731773891e-15,
+      "final_velocity_norm_Eh": 2.0919574126966313e-08,
+      "largest_energy_increase_Eh": 4.440892098500626e-15,
+      "initial_spin_orbital_1rdm_eigenvalues": [
+        0.025003119677211333,
+        0.04156836981348077,
+        0.08895730241134714,
+        0.13052567222482792,
+        0.911042697588653,
+        0.911042697588653,
+        0.9334285105093081,
+        0.9584316301865192
+      ],
+      "final_spin_orbital_1rdm_eigenvalues": [
+        0.08604081519701526,
+        0.08604081519701534,
+        0.17565740117281597,
+        0.17565740117281597,
+        0.8272590337869851,
+        0.8272590337869853,
+        0.9110427498431841,
+        0.9110427498431842
+      ],
+      "ground_spin_orbital_1rdm_eigenvalues": [
+        0.08604081519702345,
+        0.08604081519702356,
+        0.1756574011728332,
+        0.17565740117283354,
+        0.827259033786965,
+        0.8272590337869654,
+        0.911042749843175,
+        0.9110427498431755
+      ],
+      "total_accepted_substeps": 10000,
+      "total_correction_iterations": 6344,
+      "occupation_targets": [
+        1.8220853951773057,
+        1.6545056559296711,
+        0.3513149068547146,
+        0.17209404203830916
+      ],
+      "delta_tau_Eh_inv": 0.02,
+      "steps": 10000,
+      "final_tau_Eh_inv": 200.0,
+      "constraint_tolerance": 2e-14,
+      "svd_rcond": 1e-10,
+      "implementation": "Unchanged Algorithm 1 covariance fit, full Hermitian pool, exact magnetization block evaluation, symmetric product predictor, same-pool unitary occupation enforcement.",
+      "input_sha256": "bef518d99d1dc44e7a00b6db2ba67a381829eb6715dea29a12175f620a7799df",
+      "product_evaluation": "Compiled ordered rotation product, validated against the original NumPy implementation",
+      "source_sha256": {
+        "run_complex_initialization.py": "22896733c60977a1787703263bd0828aecb548471440c3e4e3e983a98ac27c23",
+        "h4_occupation_constrained_cqite.py": "a96ed70f7662f303aca7943496673913bce691fa3e01b74507876335463703d0",
+        "h4_selfcontained_core.py": "04f766af0bac167863498f56889f23b5b724b218f04d63eda02ec077f1c0f9db",
+        "compiled_products.py": "9e006fe536c967964fd1155f56d3fb6c8845c088714833f507bbd0c95bd3a5aa"
+      },
+      "software": {
+        "python": "3.11.5",
+        "numpy": "1.24.3",
+        "scipy": "1.11.1"
+      },
+      "elapsed_seconds": 139.6355654999934
+    }
+  }
+}

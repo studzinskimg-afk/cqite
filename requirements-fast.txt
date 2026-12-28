@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional accelerator for the ordered H4 rotation products.
+numba==0.58.1

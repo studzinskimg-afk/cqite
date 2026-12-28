@@ -1,0 +1,22 @@
+{
+  "data/h4_input.npz": {
+    "source": "research/h4_occupation_constrained/trajectories.npz",
+    "source_sha256": "bef518d99d1dc44e7a00b6db2ba67a381829eb6715dea29a12175f620a7799df",
+    "selection": "hamiltonian, determinants, number_diagonals, targets, ground_state, and singles_states[0] renamed initial_state"
+  },
+  "reference/h4_samples.npz": {
+    "source": "research/h4_sustained_phase_benchmark/trajectories.npz",
+    "source_sha256": "51d1be4811a5f8c902d138f0340201bb5a3c32642ca0f51e944516b8cf441d51",
+    "step_indices": [
+      0,
+      1,
+      2,
+      31,
+      280,
+      1002,
+      8407,
+      10000
+    ],
+    "selection": "initial_state and sampled states, energy and occupations for both pools"
+  }
+}

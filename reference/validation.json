@@ -1,0 +1,49 @@
+{
+  "verified_on": "2026-12-28",
+  "python": "3.11.15",
+  "software": {
+    "numpy": "1.24.3",
+    "scipy": "1.11.1",
+    "matplotlib": "3.7.2",
+    "threadpoolctl": "3.2.0",
+    "numba": "0.58.1"
+  },
+  "numerical_checks": [
+    "checks/check_phase.py",
+    "checks/check_theory.py",
+    "checks/check_spin.py",
+    "checks/check_h4.py"
+  ],
+  "h4_input_rebuild_max_differences": {
+    "hamiltonian": 3.9968028886505635e-15,
+    "number_diagonals": 0.0,
+    "targets": 1.5543122344752192e-15,
+    "initial_state": 1.9984014443252818e-15,
+    "ground_state_up_to_sign": 6.7813439762024835e-15
+  },
+  "spin_generated_csv_vs_draft": {
+    "limits": {
+      "curves": 6,
+      "max_coordinate_difference": 4.99782981666641e-09
+    },
+    "paths": {
+      "curves": 11,
+      "max_coordinate_difference": 4.999463509847146e-08
+    },
+    "generators": {
+      "curves": 12,
+      "max_coordinate_difference": 4.999463509847146e-08
+    }
+  },
+  "h4_compiled_two_step_max_state_differences": {
+    "singles": 2.4041179747749723e-13,
+    "sd": 6.383797867160015e-16
+  },
+  "h4_combination": "passed for two-step runs",
+  "plotting": "three spin PDFs and reference H4 PDF/PNG generated successfully",
+  "full_h4_production_rerun": false,
+  "archived_h4_scalar_steps_checked": 10000,
+  "copied_files_match_original_sha256": true,
+  "h4_plot_from_new_combined_npz": true,
+  "h4_rebuilt_input_one_step_run": true
+}
