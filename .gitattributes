@@ -1,0 +1,7 @@
+# Keep archived data byte-identical across checkouts.
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.npz binary
+*.pdf binary
+*.png binary
